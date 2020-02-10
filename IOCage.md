@@ -2,46 +2,40 @@
 
 This feature was added by @tprelog
 
-This should create an iocage based plugin for TasmoAdmin using nginx and php72.
-#### FreeNAS 11.3
+### This is now a [FreeNAS Community Plugin][FreeNAS_plugins]
 
-- Tested on FreeNAS 11.3-RC1
+**The current release is intended for FreeNAS 11.3 but should work with FreeNAS 11.2-U7 or later**
 
-**Download plugin and install**
+- This will create an 11.3-RELEASE iocage-jail for TasmoAdmin using *nginx* and *php72*
 
-```bash
-wget -O /tmp/tasmoadmin.json https://raw.githubusercontent.com/tprelog/iocage-tasmoadmin/11.3-RELEASE/tasmoadmin.json
-iocage fetch -P /tmp/tasmoadmin.json
-```
+## Installation on FreeNAS 11.3
 
-#### FreeNAS 11.2
+**TasmoAdmin is available from the Community Plugins page on FreeNAS 11.3**
 
-- Tested on FreeNAS 11.2-U7
-
-**Download plugin and install**
-
-```bash
-wget -O /tmp/tasmoadmin.json https://raw.githubusercontent.com/tprelog/iocage-tasmoadmin/11.2-RELEASE/tasmoadmin.json
-iocage fetch -P dhcp=on vnet=on bpf=yes -n /tmp/tasmoadmin.json
-```
+![img][FreeNAS_tasmoadmin]
 
 ---
 
-##### Reset the TasmoAdmin login
+## Installation on FreeNAS 11.2
+
+*The 11.3-RELEASE should work on FreeNAS 11.2-U7 or later*
+
+**It is possible to install this plugin on FreeNAS 11.2-U7 using the console.**
 
 ```bash
-iocage exec tasmoadmin tasmo-pwreset
+wget -O /tmp/tasmoadmin.json https://raw.githubusercontent.com/tprelog/freenas-plugin-index/11.3-RELEASE/tasmoadmin.json
+iocage fetch -P dhcp=on vnet=on vnet_default_interface=auto bpf=yes boot=on -n /tmp/tasmoadmin.json --branch 11.3-RELEASE
 ```
+
+</p>
+</details>
 
 ---
 
-To see a list of jails as well as their ip address
+###### Reset the TasmoAdmin login password if you forget
+```bash
+sudo iocage exec tasmoadmin tasmo-pwreset
+```
 
-    sudo iocage list -l
-    
-    +-----+------------+------+-------+------+-----------------+---------------------+-----+----------+
-    | JID |    NAME    | BOOT | STATE | TYPE |     RELEASE     |         IP4         | IP6 | TEMPLATE |
-    +=====+============+======+=======+======+=================+=====================+=====+==========+
-    | 1   | tasmoadmin | on   | up    | jail | 11.2-RELEASE-p3 | epair0b|192.0.1.126 | -   | -        |
-    +-----+------------+------+-------+------+-----------------+---------------------+-----+----------+
- 
+[FreeNAS_tasmoadmin]: https://github.com/tprelog/iocage-tasmoadmin/raw/master/_img/FreeNAS_tasmoadmin.png
+[FreeNAS_plugins]: https://www.freenas.org/plugins/
