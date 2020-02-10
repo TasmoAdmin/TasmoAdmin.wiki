@@ -4,7 +4,7 @@ This feature was added by @tprelog
 
 ### This is now a [FreeNAS Community Plugin][FreeNAS_plugins]
 
-**The current release is intended for FreeNAS 11.3 but should work with FreeNAS 11.2-U7 or later**
+**This is intended for FreeNAS 11.3 but should work with FreeNAS 11.2-U7 or later**
 
 - This will create an 11.3-RELEASE iocage-jail for TasmoAdmin using *nginx* and *php72*
 
