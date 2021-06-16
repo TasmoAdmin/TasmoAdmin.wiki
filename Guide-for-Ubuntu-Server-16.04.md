@@ -21,7 +21,7 @@ vim
 `sudo chown -R www-data:www-data /var/www/tasmoadmin`
 
 ### Set full read/write access on /var/www/tasmoadmin/tmp and /var/www/tasmoadmin/data
-`sudo chmod 777 /var/www/tasmoadmin/tasmoadmin/tmp && sudo chmod 777 /var/www/tasmoadmin/tasmoadmin/data`
+`sudo chmod 777 /var/www/tasmoadmin/tasmoadmin/tmp /var/www/tasmoadmin/tasmoadmin/data`
 
 ### Disable cache for php files
 `sudo rm /etc/php/7.0/apache2/conf.d/opcache.ini`
