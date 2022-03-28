@@ -74,7 +74,7 @@ docker run                  - run this container... and build locally if necessa
 * Login to DSM
 * Go To Docker -> Image
 * Click Add -> Add from Url
-* Copy / Paste this url : **https://gcr.io/tasmoadmin/tasmoadmin:latest/**
+* Copy / Paste this url : **https://ghcr.io/tasmoadmin/tasmoadmin:latest**
 * Leave all other fields blank
 * Click Add
 * Choose Tag: latest and Click Select
