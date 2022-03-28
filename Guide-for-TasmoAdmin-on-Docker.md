@@ -23,7 +23,7 @@ sudo docker run -d -p 9000:9000 -v /var/run/docker.sock:/var/run/docker.sock -v 
 sudo docker run -d -p 5555:80 -v /home/pi/Docker/TasmoAdmin/data:/data --name=TasmoAdmin --restart=always ghcr.io/tasmoadmin/tasmoadmin:latest
 
 #install tasmoadmin BETA if you want
-sudo docker run -d -p 5556:80 -v /home/pi/Docker/TasmoAdmin/data:/data --name=TasmoAdmin-BETA --restart=always ghcr.io/tasmoadmin/tasmoadmin:latest:beta
+sudo docker run -d -p 5556:80 -v /home/pi/Docker/TasmoAdmin/data:/data --name=TasmoAdmin-BETA --restart=always ghcr.io/tasmoadmin/tasmoadmin:beta
 
 #check if containers r running
 sudo docker ps
