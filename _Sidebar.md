@@ -1,14 +1,16 @@
-[**Home**](/reloxx13/TasmoAdmin/wiki)
+[**Home**](/TasmoAdmin/TasmoAdmin/wiki)
 
 ***
 **Guides**
-* [Guide for Ubuntu Server 16.04](/reloxx13/TasmoAdmin/wiki/Guide-for-Ubuntu-Server-16.04)
-* [Guide for TasmoAdmin on Docker](/reloxx13/TasmoAdmin/wiki/Guide-for-TasmoAdmin-on-Docker)
-* [Guide for TasmoAdmin on FreeNAS](/reloxx13/TasmoAdmin/wiki/IOCage)
-***
-* [**JSON Error and how to fix**](/reloxx13/TasmoAdmin/wiki/JSON-Error)
-* [Custom nginx Config](/reloxx13/TasmoAdmin/wiki/Custom-nginx.config)
-* [Use SSL (Docker)](/reloxx13/TasmoAdmin/wiki/Docker-SSL)
+
+* [Guide for Ubuntu Server 16.04](/TasmoAdmin/TasmoAdmin/wiki/Guide-for-Ubuntu-Server-16.04)
+* [Guide for TasmoAdmin on Docker](/TasmoAdmin/TasmoAdmin/wiki/Guide-for-TasmoAdmin-on-Docker)
+* [Guide for TasmoAdmin on FreeNAS](/TasmoAdmin/TasmoAdmin/wiki/IOCage)
 
 ***
-[**FAQ**](/reloxx13/TasmoAdmin/wiki/FAQ)
+* [JSON Error and how to fix](/TasmoAdmin/TasmoAdmin/wiki/JSON-Error)
+* [Custom nginx Config](/TasmoAdmin/TasmoAdmin/wiki/Custom-nginx.config)
+* [Use SSL (Docker)](/TasmoAdmin/TasmoAdmin/wiki/Docker-SSL)
+
+***
+[**FAQ**](/TasmoAdmin/TasmoAdmin/wiki/FAQ)
