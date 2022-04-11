@@ -11,6 +11,7 @@ php \
 libapache2-mod-php \
 php7.0-curl \
 php7.0-zip \
+php7.0-mbstring \
 git \
 vim
 ```
