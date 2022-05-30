@@ -105,7 +105,25 @@ Above example starts the docker image on port 8124.The path has to be adapted to
 Description:
 ```
 docker run                  - run this container... and build locally if necessary first.
-      -it                   - attach a terminal session so we can see what is going on.
+      -it                   - atInstall TasmoAdmin on a Synology NAS running Docker
+
+Docker UI (Synology):
+Login to DSM
+Go To Docker -> Registry
+Add https://ghcr.io (will end in an error but the image will appear in the Synology Docker app later and it even recognizes the registry (https://ghcr.io))
+
+Terminal:
+SSH login via putty to DSM
+sudo -i
+docker pull ghcr.io/tasmoadmin/tasmoadmin:latest
+
+Docker UI (Synology):
+Login to DSM
+Go to Docker -> image/launch
+Advanced Settings
+Enable auto-restart
+set Local Ports (not automatic)
+Volume -> persistent pathtach a terminal session so we can see what is going on.
       -v /host/data:/data   - /host/data is a host directory which is linked to the /data directory inside the container.
       -p 9999:80            - connect local port 9999 to the exposed internal port 80.
       --name tasmoadmin     - give this container a friendly local name.
@@ -114,11 +132,21 @@ docker run                  - run this container... and build locally if necessa
 
 ## Install TasmoAdmin on a Synology NAS running Docker
 
-* Login to DSM
-* Go To Docker -> Image
-* Click Add -> Add from Url
-* Copy / Paste this url : **https://ghcr.io/tasmoadmin/tasmoadmin:latest**
-* Leave all other fields blank
-* Click Add
-* Choose Tag: latest and Click Select
+Install TasmoAdmin on a Synology NAS running Docker
 
+- Docker UI (Synology):
+Login to DSM
+Go To Docker -> Registry
+Add https://ghcr.io/ (will end in an error but the image will appear in the Synology Docker app later and it even recognizes the registry (https://ghcr.io/))
+
+- Terminal:
+SSH login to DSM
+`sudo -i docker pull ghcr.io/tasmoadmin/tasmoadmin:latest`
+
+- Docker UI (Synology):
+Login to DSM
+Go to Docker -> image/launch
+Advanced Settings
+Enable auto-restart
+set Local Ports (not automatic)
+Volume -> persistent path
