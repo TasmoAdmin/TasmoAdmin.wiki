@@ -17,15 +17,11 @@ unzip \
 vim
 ```
 
-### Clone TasmoAdmin from github
-`sudo git clone https://github.com/reloxx13/TasmoAdmin.git /var/www/tasmoadmin`
+### Setup TasmoAdmin
 
-### Setup Composer
+Download latest [release](https://github.com/TasmoAdmin/TasmoAdmin/releases/latest) zip file.
 
-Follow [this guide](https://www.digitalocean.com/community/tutorials/how-to-install-composer-on-ubuntu-20-04-quickstart).
-
-Once installed run `composer install -d /var/www/tasmoadmin`
-
+Unzip contents to `/var/www/`
 
 ### Change owner of /var/www/tasmoadmin
 `sudo chown -R www-data:www-data /var/www/tasmoadmin`
