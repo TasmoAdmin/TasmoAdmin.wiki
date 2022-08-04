@@ -17,7 +17,7 @@ This will download and start the the application which should be available at ht
 You can mount a volume to ensure that data is persisted between restarts.
 
 ```shell
-docker run -it -p 8080:80 -v C:/TasmoAdmin:/data/tasmoadmin ghcr.io/tasmoadmin/tasmoadmin:latest
+docker run -it -p 8080:80 -v C:/TasmoAdmin:/data ghcr.io/tasmoadmin/tasmoadmin:latest
 ```
 
 Make sure the directory you're mounting on the host exists before hand. in the example above this is `C:/TasmoAdmin`.
@@ -37,7 +37,7 @@ This will download and start the the application which should be available at ht
 You can mount a volume to ensure that data is persisted between restarts.
 
 ```shell
-docker run -it -p 8080:80 -v /path/to/data:/data/tasmoadmin ghcr.io/tasmoadmin/tasmoadmin:latest
+docker run -it -p 8080:80 -v /path/to/data:/data ghcr.io/tasmoadmin/tasmoadmin:latest
 ```
 
 Where `/path/to/data` is the path where you want the data persisted. It must exist before starting.
