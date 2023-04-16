@@ -1,4 +1,6 @@
 
+**Out of date as minimum requirements are PHP 8.1**
+
 ### Ubuntu Linux
 ubuntu-16.04.3-server-amd64.iso (https://www.ubuntu.com/download)
 
