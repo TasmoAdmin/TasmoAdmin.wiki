@@ -1,7 +1,7 @@
 ### Debian 10 Buster - Linux
 debian-10.13.0-amd64-netinst.iso (https://www.debian.org/releases/buster/debian-installer/index.de.html)
 
-### Install php8 from special repo (Skip this step on debian version > 10)
+### Install php8 from special repo (Skip this step on debian version > 11)
 ```
 sudo apt-get -y install lsb-release apt-transport-https ca-certificates 
 sudo wget -O /etc/apt/trusted.gpg.d/php.gpg https://packages.sury.org/php/apt.gpg
