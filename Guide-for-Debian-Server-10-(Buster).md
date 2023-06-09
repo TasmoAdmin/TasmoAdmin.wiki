@@ -20,6 +20,7 @@ libapache2-mod-php \
 php8.2-curl \
 php8.2-zip \
 php8.2-mbstring \
+php8.2-xml \
 git \
 unzip \
 nano
