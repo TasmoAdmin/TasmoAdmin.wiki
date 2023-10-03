@@ -30,10 +30,10 @@ Unzip contents to `/var/www/`
 `sudo chown -R www-data:www-data /var/www/tasmoadmin`
 
 ### Set full read/write access on /var/www/tasmoadmin/tmp and /var/www/tasmoadmin/data
-`sudo chmod 777 /var/www/tasmoadmin/tasmoadmin/tmp /var/www/tasmoadmin/tasmoadmin/data`
+`sudo chmod 777 /var/www/tasmoadmin/tmp /var/www/tasmoadmin/data`
 
 ### Disable cache for php files
-`sudo rm /etc/php/7.0/apache2/conf.d/opcache.ini`
+`sudo rm /etc/php/8.1/apache2/conf.d/10-opcache.ini`
 
 ### Create tasmoadmin.conf
 `sudo vim /etc/apache2/sites-available/tasmoadmin.conf`
@@ -47,8 +47,8 @@ Enter:
 <VirtualHost *:9999>
 	ServerName tasmoadmin
 	ServerAdmin webmaster@localhost
-	DocumentRoot /var/www/tasmoadmin/tasmoadmin
-	<Directory /var/www/tasmoadmin/tasmoadmin>
+	DocumentRoot /var/www/tasmoadmin/
+	<Directory /var/www/tasmoadmin/>
 	AllowOverride All
 	Order allow,deny
 	allow from all
