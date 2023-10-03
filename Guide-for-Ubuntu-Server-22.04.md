@@ -2,18 +2,19 @@
 **Out of date as minimum requirements are PHP 8.1**
 
 ### Ubuntu Linux
-ubuntu-16.04.3-server-amd64.iso (https://www.ubuntu.com/download)
+ubuntu-22.04-server-amd64.iso (https://www.ubuntu.com/download)
 
 ### Install required packages
 ```
-sudo apt-get update && \
-sudo apt-get install \
+sudo apt update && \
+sudo apt install \
 apache2 \
 php \
 libapache2-mod-php \
-php7.0-curl \
-php7.0-zip \
-php7.0-mbstring \
+php8.1-curl \
+php8.1-zip \
+php8.1-mbstring \
+php8.1-xml \
 git \
 unzip \
 vim
