@@ -45,7 +45,7 @@ Where `/path/to/data` is the path where you want the data persisted. It must exi
 You can also use SSL with a self signed certificate.
 
 ```shell
-docker run -d -p 5443:443 -e SSL=true -v /path/to/data:/data ghcr.io/tasmoadmin/tasmoadmin:latest
+docker run -d -p 8443:443 -e SSL=true -v /path/to/data:/data ghcr.io/tasmoadmin/tasmoadmin:latest
 ```
 You can add your own certificate by replacing tasmoadmin.key and tasmoadmin.crt which are stored in /path/to/data/nginx/certs
 
