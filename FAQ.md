@@ -12,7 +12,7 @@ TasmoAdmin will ask for a new username and password now.
 ### Freeup disk space
 You can now free up some diskspace or clean your installation.
 To do that, simply add
-`?clean=keys`
+`actions?clean=keys`
 to the end of the URL   
    
 Replace keys with what you want to cleanup   
@@ -26,7 +26,9 @@ Keys:
 You can delete multi types at once if you seperate them with a underscore `_`
 
 E.g. to clean all:
-http://192.168.178.xx/?clean=i18n_sessions_firmwares_config_devices
+```
+http://192.168.178.xx/actions?clean=i18n_sessions_firmwares_config_devices
+```
 
 This will free up some space from old sessions (since sessions lifetimes are 1 year) or delete corrupted config.
 But you need to be logged in to clean.
